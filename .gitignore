@@ -1,0 +1,16 @@
+.next/
+node_modules/
+# .env.examples
+# .env
+# .DS_Store
+# *.log
+# dist
+# build
+# .vscode
+# .vercel
+# .env*
+# PROJECT_STRUCTURE.md
+# *.tsbuildinfo
+# !.env.example
+# supabase/.temp/
+# test-results/

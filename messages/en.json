@@ -1,0 +1,1926 @@
+{
+  "notFound": {
+    "title": "Page not found",
+    "body": "This page may have moved or the address may be incorrect.",
+    "back": "Go back",
+    "home": "Go to homepage"
+  },
+  "notifications": {
+    "dismiss": "Dismiss notification",
+    "subscriptionSubmitted": "Successfully submitted request.",
+    "subscriptionFailed": "Unable to submit the request."
+  },
+  "planChange": {
+    "request": "Plan change",
+    "currentPlan": "Current plan",
+    "requestedPlan": "Requested plan",
+    "continue": "Continue to checkout",
+    "choose": "Choose a plan and submit it for Lumi’s approval at checkout.",
+    "pending": "Lumi is reviewing your request to switch to {plan}.",
+    "viewRequests": "View requests",
+    "checkoutTitle": "Request a plan change",
+    "checkoutDescription": "Lumi will review your request. The new plan takes effect on this subscription after approval.",
+    "loading": "Loading your subscription…",
+    "unavailable": "This plan change is unavailable. Open your ERP service to review the plans you can request.",
+    "backToServices": "Back to ERP services",
+    "backToSubscription": "Back to subscription",
+    "submit": "Submit plan change request",
+    "submitted": "Plan change request submitted for approval.",
+    "transition": "{previous} → {requested}",
+    "approve": "Approve plan change",
+    "approved": "Plan change approved.",
+    "rejected": "Plan change request rejected."
+  },
+  "supportInbox": {
+    "tickets": "Tickets",
+    "openCount": "{count, plural, one {# open} other {# open}}",
+    "search": "Search tickets",
+    "noResults": "No tickets match your search.",
+    "empty": "No tickets yet.",
+    "emptyThread": "Conversations will appear here when a ticket is created.",
+    "adminIntro": "Review support tickets and reply to customers in the same conversation.",
+    "newTicket": "New ticket",
+    "createTicket": "Create a support ticket",
+    "createDetails": "Include the ERP workspace, when the issue began, and the steps that led to it.",
+    "sendTicket": "Send ticket",
+    "created": "Support ticket submitted.",
+    "loadError": "Unable to load the support conversation.",
+    "retry": "Retry",
+    "refresh": "Refresh conversation",
+    "reply": "Reply to this ticket",
+    "sendReply": "Send reply",
+    "replySent": "Reply sent.",
+    "conversation": "Conversation messages",
+    "lumiSupport": "Lumi Support",
+    "customer": "Customer",
+    "you": "You",
+    "status": "Ticket status",
+    "saveStatus": "Update status",
+    "statusSaved": "Ticket status updated.",
+    "resolvedMessage": "This ticket is resolved. Lumi Support can reopen the conversation if you need to follow up."
+  },
+  "companyProfile": {
+    "contactDetails": "Contact details",
+    "accountEmail": "Account email",
+    "companyDetails": "Company details",
+    "company_industry": "Industry",
+    "company_website": "Company website",
+    "company_size": "Company size",
+    "company_address": "Street address",
+    "company_city": "City or township",
+    "company_country": "Country or region"
+  },
+  "instanceOverview": {
+    "instanceStatus": "ERP instance status",
+    "accessible": "Access enabled",
+    "deactivated": "Deactivated in preview",
+    "unavailable": "Unavailable",
+    "openServer": "Open ERP server",
+    "deactivate": "Deactivate instance",
+    "reactivate": "Reactivate instance",
+    "health": "System health",
+    "operational": "Operational",
+    "offline": "Offline",
+    "storage": "Storage usage",
+    "region": "Hosting region",
+    "regionValue": "Singapore · Asia Pacific",
+    "platforms": "Downloads and access",
+    "openBrowser": "Open in browser",
+    "exports": "Data export",
+    "database": "Export database",
+    "csv": "Export CSV files",
+    "subscriptionJson": "Subscription details (JSON)",
+    "moreExport": "More about export",
+    "previewNote": "Lumi manages ERP instances through this portal. Placeholder values, platform downloads, ERP data exports and live instance controls require a connected ERP system.",
+    "confirmTitle": "Deactivate this ERP instance?",
+    "confirmEffect": "This simulates disabling access to your ERP product in the portal.",
+    "confirmEnd": "Your subscription still ends on {end}.",
+    "confirmAnyEnd": "Your subscription keeps its scheduled end date."
+  },
+  "nav": {
+    "home": "Home",
+    "features": "Products",
+    "manual": "Manual",
+    "portal": "Portal",
+    "contact": "Contact Us",
+    "blog": "Insights",
+    "search": "Search",
+    "secureLogin": "Login",
+    "goToPortal": "Go to Portal",
+    "searchPlaceholder": "Search products, insights ...",
+    "noResults": "No results found"
+  },
+  "brand": {
+    "product": "Lumi Compass",
+    "category": "Logistics ERP",
+    "footer": "A practical ERP platform for logistics, warehouse, dispatch, inventory, and enterprise operations."
+  },
+  "features": {
+    "eyebrow": "ERP systems",
+    "title": "Lumi Compass ERP systems for logistics, warehouse, and dispatch operations.",
+    "body": "Pricing is not shown publicly. During trial setup, we match the system to your team size, branch count, and workflow.",
+    "library": "Capability library",
+    "allCategories": "All categories",
+    "searchPlaceholder": "Search ERP by name",
+    "browseLabel": "Browse all ERP products",
+    "noProductsFound": "Not Found",
+    "comingSoon": "Coming soon...",
+    "badgeComingSoon": "Coming soon",
+    "exploreMore": "Explore more",
+    "tiles": [
+      "Receiving",
+      "Inventory",
+      "Dispatch",
+      "Customers",
+      "Staff",
+      "Documents",
+      "Dashboard",
+      "Security",
+      "Portal",
+      "Support"
+    ]
+  },
+  "contact": {
+    "eyebrow": "Talk to us",
+    "title": "Start your Lumi Compass free trial",
+    "body": "Tell us about your logistics operation. We will help set up a trial workspace for your team. No credit card required.",
+    "name": "Name",
+    "company": "Company",
+    "email": "Email",
+    "phone": "Phone",
+    "interest": "Interest",
+    "message": "Message",
+    "send": "Send enquiry",
+    "sending": "Sending...",
+    "successTitle": "We received your message",
+    "success": "Thanks for contacting Lumi. Our team will review your enquiry and reply to the email address you provided.",
+    "error": "We couldn’t send your enquiry. Please try again."
+  },
+  "contactPage": {
+    "eyebrow": "Talk to us",
+    "title": "Start your 60-day Lumi Compass ERP free trial.",
+    "body": "Tell us about your warehouse, dispatch, inventory, and customer workflows. We will prepare a trial workspace with no credit card required.",
+    "trialCardTitle": "60-day free trial",
+    "trialCardBody": "You can test a trial workspace aligned with your workflow and data needs. No credit card required.",
+    "supportTitle": "Already a customer?",
+    "supportBody": "For account, billing, or ERP help, contact our support team directly.",
+    "points": {
+      "consultation": "ERP setup consultation",
+      "planning": "Implementation and onboarding planning",
+      "setup": "Access governance and support workflow setup"
+    }
+  },
+  "manual": {
+    "eyebrow": "Implementation resources",
+    "title": "Manuals organized by ERP product with dedicated support resources.",
+    "body": "Use these guides for customer onboarding, daily ERP workflows, printing, dispatch, inventory, and support procedures.",
+    "onboardingBody": "Guide new customers through account setup, first login, and the first ERP workflow.",
+    "workflowBody": "Document receiving, inventory, dispatch, truck operations, and reporting steps.",
+    "readinessBody": "Keep implementation notes, printing setup, support paths, and training material in one place.",
+    "openCollection": "Open manual",
+    "noAvailable": "Not Available",
+    "labels": {
+      "manuals": "manuals",
+      "supportDocs": "support docs"
+    },
+    "stats": {
+      "products": {
+        "label": "Products covered",
+        "body": "ERP products with active guide collections."
+      },
+      "guides": {
+        "label": "Published manuals",
+        "body": "Read guides in English or Burmese."
+      },
+      "support": {
+        "label": "Support docs",
+        "body": "Related links, setup notes, and support references."
+      }
+    }
+  },
+  "manualDetail": {
+    "backToManuals": "Back to manuals",
+    "emptyBody": "This guide has no content yet.",
+    "needHelp": "Need Help?",
+    "contactSupport": "Contact Support",
+    "openTicket": "Open Support Ticket",
+    "supportBody": "Contact Lumi for help setting up or using your ERP.",
+    "lastUpdated": "Last updated on {date}",
+    "readTime": "Read Time"
+  },
+  "header": {
+    "language": "Language",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "products": {
+      "logistics": "Logistics, dispatch, inventory",
+      "warehouse": "Stock and warehouse visibility",
+      "fleet": "Routes and delivery progress"
+    }
+  },
+  "footer": {
+    "scrollToTop": "Scroll to top",
+    "products": "Products",
+    "resources": "Resources",
+    "contact": "Contact",
+    "location": "Yangon, Myanmar",
+    "supportDesk": "Sales and support desk",
+    "copyright": "© 2026 Lumi Compass. Enterprise ERP for modern operations.",
+    "tagline": "Logistics, warehouse, dispatch, and enterprise management solutions."
+  },
+  "featureDetail": {
+    "overviewEyebrow": "Product overview",
+    "requestDemo": "Request a demo",
+    "startTrial": "Start 60-day free trial",
+    "openManual": "Open manual",
+    "valueTitle": "What {product} is built for",
+    "valueBody": "{summary} Configure it for your team structure, branch model, and day-to-day operating needs.",
+    "chartTitle": "Typical trial outcomes (sample KPIs)",
+    "chartHeading": "Data-backed improvement view",
+    "chartBody": "Track key KPIs against baseline performance during the trial to validate measurable process gains.",
+    "performanceTrend": "Performance trend",
+    "screenshotsTitle": "Platform snapshots",
+    "snapshotsHeading": "UI and workflow snapshots",
+    "benefitsTitle": "Proof-driven business benefits",
+    "benefitsHeading": "Outcome-focused rollout and measurable value",
+    "metrics": {
+      "manualWorkload": "Manual workload",
+      "dispatchTurnaround": "Dispatch turnaround",
+      "inventoryAccuracy": "Inventory accuracy"
+    },
+    "featureCards": {
+      "scalable": {
+        "title": "Scalable workflows",
+        "body": "Keep operations consistent as teams, branches, and transaction volume grow."
+      },
+      "security": {
+        "title": "Role-based security",
+        "body": "Control access by department, responsibility, and approval boundaries."
+      },
+      "visibility": {
+        "title": "Real-time visibility",
+        "body": "Track live process status across teams in one consolidated operational view."
+      },
+      "onboarding": {
+        "title": "Fast onboarding",
+        "body": "Get new teams productive quickly with guided tasks and familiar layouts."
+      }
+    },
+    "helpsEyebrow": "What this system is for",
+    "products": {
+      "default": {
+        "helpsTitle": "What this product helps you improve",
+        "helpsIntro": "Lumi packages are designed around real handoffs in your business—so you get clarity on what to expect before you talk to sales.",
+        "helpsPoints": [
+          "Replace scattered spreadsheets and chat threads with one operational record.",
+          "Give managers live status without chasing teams for updates.",
+          "Align approvals and traceability with how your company actually works.",
+          "Roll out in phases so teams adopt workflows without stopping the business."
+        ]
+      },
+      "logistics-erp": {
+        "helpsTitle": "What Logistics ERP helps you solve",
+        "helpsIntro": "For teams that move freight and paperwork every day: receiving, the warehouse floor, dispatch, and finance-friendly records should tell the same story—not four different versions.",
+        "helpsPoints": [
+          "Line up receiving, inventory, and dispatch on one timeline so shifts do not drop handoffs.",
+          "Cut duplicate entry between operational paperwork and billing-ready data.",
+          "Give supervisors live load and truck status instead of message chasing.",
+          "Standardize approvals and history for audits, claims, and customer questions."
+        ]
+      },
+      "warehouse-plus": {
+        "helpsTitle": "What Warehouse Plus helps you solve",
+        "helpsIntro": "When you run more than one storage location or a fast-moving SKU mix, “stock truth” and disciplined movement matter more than another pretty dashboard.",
+        "helpsPoints": [
+          "See accurate stock by location before you promise dates to sales or customers.",
+          "Catch variance, damage, and holds before they reach dispatch.",
+          "Support counts and reconciliation without freezing the floor.",
+          "Give planners one inventory picture instead of spreadsheet islands."
+        ]
+      },
+      "fleet-tracking": {
+        "helpsTitle": "What Fleet Tracking helps you solve",
+        "helpsIntro": "For delivery networks and fleets where route reality matters: customers and dispatch should see the same ETA story, before a delay becomes a service failure.",
+        "helpsPoints": [
+          "Track assigned trucks and routes so dispatch and customers stay aligned.",
+          "Spot delays early—reassign or communicate before the window is missed.",
+          "Reduce “where is my load?” calls with steady progress updates.",
+          "Tie driver activity to trips and stops for accountability and follow-up."
+        ]
+      }
+    },
+    "loginPrompt": {
+      "title": "See more in your account",
+      "body": "Log in to the customer portal for subscription details, trial workspace tools, and deeper product resources.",
+      "cta": "Log in",
+      "dismissAria": "Dismiss"
+    },
+    "pricing": {
+      "eyebrow": "Plans by company size",
+      "title": "Three tiers that scale with your operation",
+      "subtitle": "Starter fits smaller teams; Growth adds throughput for busier seasons and branches; Enterprise aligns large, complex organizations. MMK list prices shown—confirm billing and tax with sales.",
+      "perMonth": "per month, billed monthly",
+      "monthlyBilling": "Pay monthly",
+      "annualBilling": "Pay yearly",
+      "perMonthAnnual": "per month on an annual plan",
+      "trialNoCredit": "No Credit Card or Payment Method Required",
+      "billedYearly": "{amount} billed yearly",
+      "contactUs": "Custom pricing",
+      "contactHint": "We will size seats, integrations, and rollout with you.",
+      "popular": "Most popular",
+      "cta": "Talk to sales",
+      "footnote": "Figures are illustrative list tiers based on the product base price. Final quotes depend on seats, integrations, services, and contract terms.",
+      "tiers": {
+        "starter": {
+          "name": "Starter",
+          "audience": "Small teams · single site",
+          "bullets": [
+            "Core workflows your team uses every day",
+            "Ideal when you are organizing one primary operating location",
+            "Standard onboarding paths and email-based support"
+          ]
+        },
+        "growth": {
+          "name": "Growth",
+          "audience": "Mid-size · multi-branch",
+          "bullets": [
+            "Higher throughput for peak seasons and additional branches",
+            "More seats and parallel workflows as volume grows",
+            "Priority support options for faster responses"
+          ]
+        },
+        "enterprise": {
+          "name": "Enterprise",
+          "audience": "Large org · complex operations",
+          "bullets": [
+            "Maximum scale for layered structures and governance needs",
+            "Strong alignment for approvals, audit trails, and policy",
+            "Dedicated rollout and success planning with our team"
+          ]
+        }
+      }
+    },
+    "benefits": {
+      "faster": {
+        "title": "Faster operations",
+        "body": "{product} reduces repeated manual steps and follow-ups across teams."
+      },
+      "decisions": {
+        "title": "Better decision quality",
+        "body": "Leadership gets cleaner reporting from one trusted operational data source."
+      },
+      "rollout": {
+        "title": "Rapid rollout",
+        "body": "Use the 60-day trial to tailor setup, workflows, and user adoption quickly."
+      },
+      "risk": {
+        "title": "Lower operational risk",
+        "body": "Approval flow and activity traceability lower process and compliance risk."
+      }
+    }
+  },
+  "productDetail": {
+    "ctas": {
+      "startTrial": "Start Free Trial",
+      "bookDemo": "Book Demo"
+    },
+    "demoRequest": {
+      "description": "Request your trial here. Lumi will review it and assign a workspace after approval.",
+      "submitting": "Submitting request...",
+      "error": "Could not submit your request right now.",
+      "error_already_subscribed": "You are already subscribed to this plan.",
+      "error_trial_not_allowed": "Trial is not available while you have an active paid subscription.",
+      "error_plan_downgrade_not_allowed": "Switching to a trial plan is not allowed.",
+      "requestMessage": "Requested the {plan} from the product page.",
+      "getPlan": "Get {plan} plan",
+      "billing": {
+        "monthly": "monthly",
+        "annual": "annual"
+      }
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Choose the plan that fits your logistics operation",
+      "body": "Compare the available monthly and annual plans in Myanmar kyat.",
+      "recommended": "Most popular",
+      "monthlyToggle": "Monthly",
+      "yearlyToggle": "Yearly",
+      "saveUpTo": "Save up to '{percent}'%",
+      "savePercent": "Save '{percent}'%",
+      "savePerYear": "You save '{amount}'/year",
+      "monthlyBilling": "Flexible billing",
+      "perMonthMonthly": "per month, billed monthly",
+      "annualBilling": "Annual plan",
+      "perMonthAnnual": "per month, billed annually",
+      "billedYearly": "'{amount}' billed once per year",
+      "bestValue": "Best value",
+      "custom": "Custom pricing",
+      "trialLabel": "Trial",
+      "backendManaged": "Contact Lumi for the available plans and pricing.",
+      "footnote": "Lumi reviews subscription requests before activating access.",
+      "labels": {
+        "access": "60-day access",
+        "approval": "Approval required"
+      }
+    },
+    "finalCta": {
+      "eyebrow": "Lumi ERP",
+      "headline": "Manage Logistics Operations From One Platform",
+      "subheadline": "Track shipments, manage fleets, optimize warehouses and improve customer experience with Lumi Logistics ERP."
+    },
+    "logistics": {
+      "eyebrow": "Logistics ERP platform",
+      "heroVisual": {
+        "eyebrow": "Logistics workspace preview"
+      },
+      "trustIndicators": [
+        {
+          "title": "Real-time tracking",
+          "body": "Follow active shipments, statuses, and exceptions as they move."
+        },
+        {
+          "title": "Fleet management",
+          "body": "Coordinate trucks, drivers, routes, dispatch, and utilization."
+        },
+        {
+          "title": "Warehouse visibility",
+          "body": "Connect receiving, inventory, staging, and dispatch workflows."
+        },
+        {
+          "title": "Customer portal",
+          "body": "Give customers clean visibility without exposing internal work."
+        }
+      ],
+      "businessValue": {
+        "eyebrow": "Business value",
+        "title": "Run logistics with fewer delays and clearer accountability",
+        "body": "Lumi Logistics ERP centralizes dispatch, warehouse, fleet, customer, and reporting workflows so operations teams can make faster decisions with reliable data.",
+        "outcomes": [
+          {
+            "title": "Reduce delivery delays",
+            "body": "Spot route issues, dispatch gaps, and loading bottlenecks before they become customer escalations."
+          },
+          {
+            "title": "Improve fleet utilization",
+            "body": "Keep vehicles, drivers, assignments, and status changes visible from one operational view."
+          },
+          {
+            "title": "Centralize operations",
+            "body": "Replace scattered spreadsheets with shared workflows for orders, dispatch, tracking, and inventory."
+          },
+          {
+            "title": "Improve satisfaction",
+            "body": "Give teams and customers better shipment clarity with fewer manual status follow-ups."
+          }
+        ]
+      },
+      "workflow": {
+        "eyebrow": "Workflow",
+        "title": "A connected logistics workflow from order to insight",
+        "body": "Each stage stays visible, assigned, and ready for reporting, giving managers a clear picture of what is moving and what needs attention.",
+        "stepLabel": "Step",
+        "manualLinkText": "For detailed information regarding our workflows, please consult the product manuals.",
+        "manualLinkLabel": "View Manuals",
+        "steps": [
+          {
+            "title": "Customer Order",
+            "body": "Capture shipment requests, customer details, destinations, and service requirements."
+          },
+          {
+            "title": "Dispatch Planning",
+            "body": "Group orders, review capacity, and prepare dispatch schedules."
+          },
+          {
+            "title": "Vehicle Assignment",
+            "body": "Assign trucks, drivers, routes, and loading windows to each shipment."
+          },
+          {
+            "title": "Shipment Tracking",
+            "body": "Monitor shipment status, milestones, exceptions, and customer updates."
+          },
+          {
+            "title": "Delivery Confirmation",
+            "body": "Confirm delivery, close tasks, and keep proof of completion organized."
+          },
+          {
+            "title": "Analytics & Reporting",
+            "body": "Review delivery performance, utilization, delays, and operational trends."
+          }
+        ]
+      },
+      "screenshots": {
+        "eyebrow": "Product screens",
+        "title": "Operational dashboards designed for daily logistics work",
+        "body": "See how the operations dashboard and goods receipt screen support the daily handoff between dispatch and the warehouse.",
+        "items": [
+          {
+            "title": "Dashboard",
+            "label": "Business Overview",
+            "imageSrc": "/imgs/lumi-compass-dashboard.jpeg"
+          },
+          {
+            "title": "Receive Goods",
+            "label": "Create and Print Voucher",
+            "imageSrc": "/imgs/lumi-compass-rcgoods.png"
+          }
+        ]
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "title": "Questions logistics teams ask before rollout",
+        "items": [
+          {
+            "question": "How do warehouse and dispatch teams work together?",
+            "answer": "The warehouse can receive and stage goods while dispatch groups orders and assigns vehicles. Both teams can follow shipment milestones from the same workflow."
+          },
+          {
+            "question": "What should we test with our first route?",
+            "answer": "Use one sample order to test receiving, dispatch, and delivery confirmation. Review how your team handled delays and handed off the proof of delivery."
+          },
+          {
+            "question": "Where do we open our assigned logistics workspace?",
+            "answer": "Open My ERP services in the Lumi portal after approval. The assigned workspace shows its plan, end date, and server link when available."
+          }
+        ]
+      }
+    }
+  },
+  "portal": {
+    "register": "Register",
+    "fullName": "Full name",
+    "company": "Company",
+    "phone": "Phone",
+    "email": "Email",
+    "password": "Password",
+    "registerButton": "Create customer workspace",
+    "logout": "Logout",
+    "active": "Active",
+    "subscribe": "Subscribe",
+    "addShipment": "Add shipment",
+    "addItem": "Add item",
+    "openTicket": "Open ticket",
+    "reference": "Reference",
+    "origin": "Origin",
+    "destination": "Destination",
+    "eta": "ETA",
+    "sku": "SKU",
+    "itemName": "Item name",
+    "quantity": "Quantity",
+    "warehouse": "Warehouse",
+    "subject": "Subject",
+    "message": "Message",
+    "wrongAccountTitle": "Customer portal only",
+    "wrongAccountBody": "Your account is not a customer workspace. Sign out and use the staff or admin console, or sign in with a customer account.",
+    "goHome": "Back to home",
+    "customerPortal": {
+      "comingSoon": "Coming soon",
+      "sidebar": {
+        "overview": "Overview",
+        "erpInstances": "ERP Instances",
+        "warehouseData": "Warehouse Data",
+        "userAccess": "User Access",
+        "systemSettings": "System Settings"
+      },
+      "inline": {
+        "text001": "Unable to load dashboard.",
+        "text002": "Authentication failed.",
+        "text003": "Subscription created. Add the ERP name, branch, and download links from this setup area.",
+        "text004": "Unable to update subscription.",
+        "text010": "Main operation",
+        "text011": "ERP names and module visibility have been updated.",
+        "text012": "Unable to update ERP settings.",
+        "text013": "Subscription change saved.",
+        "text014": "Unable to export data.",
+        "text015": "Unable to create ticket.",
+        "text016": "Account profile updated.",
+        "text017": "Unable to update account.",
+        "text018": "Are you sure you want to log out?",
+        "text019": "Loading...",
+        "text020": "Back to website",
+        "text021": "Sign in to continue ERP subscription setup.",
+        "text022": "Sign in to your customer workspace.",
+        "text023": "Sign in",
+        "text024": "name@company.com",
+        "text025": "Enter password",
+        "text026": "Remember me",
+        "text027": "Forgot password?",
+        "text028": "Sign In",
+        "text029": "My Workspace",
+        "text030": "Overview",
+        "text031": "ERP Instances",
+        "text032": "Browse ERPs",
+        "text033": "Support",
+        "text034": "Account",
+        "text035": "Search instances, ERP products, downloads, and support items",
+        "text036": "Go back to website",
+        "text037": "Notifications",
+        "text038": "Refresh",
+        "text039": "Customer ERP Portal",
+        "text040": "Subscribe ERP",
+        "text041": "Subscribed ERPs",
+        "text042": "Next due date",
+        "text043": "Open tickets",
+        "text044": "Total Monthly Spend",
+        "text045": "Subscription Summary",
+        "text046": "No ERP subscriptions yet",
+        "text047": "Browse available ERP products and start a subscription to create an instance.",
+        "text048": "Status",
+        "text049": "Plan Tier",
+        "text050": "Due date",
+        "text051": "Action",
+        "text052": "Manage",
+        "text053": "No active ERP instances",
+        "text054": "Only active ERP products appear here. Subscribe to an ERP to create the first instance.",
+        "text055": "Due",
+        "text056": "due",
+        "text057": "Sync",
+        "text058": "Settings",
+        "text059": "Browse active ERP products",
+        "text060": "Available ERP Systems",
+        "text061": "Subscribed",
+        "text062": "Subscribe",
+        "text068": "Name",
+        "text069": "Email",
+        "text070": "Role",
+        "text071": "Owner",
+        "text072": "Finance Admin",
+        "text074": "Inventory units",
+        "text075": "Shipments in transit",
+        "text076": "Assigned seats",
+        "text077": "Recent activity",
+        "text078": "Core ERP features for one operation.",
+        "text079": "More seats and branch-ready controls.",
+        "text080": "Large teams, governance, and rollout support.",
+        "text081": "Current plan",
+        "text082": "Lower to Starter",
+        "text083": "Subscription status",
+        "text084": "Resume",
+        "text085": "Cancel at renewal",
+        "text086": "ERP system name",
+        "text087": "Branch or operation name",
+        "text088": "Modules shown in this ERP",
+        "text089": "Save settings",
+        "text090": "Desktop app",
+        "text091": "Mobile app",
+        "text092": "Web interface",
+        "text093": "Open the download page for this subscribed ERP interface.",
+        "text094": "Export ERP data",
+        "text095": "Download customer-side JSON snapshots for system summary or transaction review.",
+        "text096": "Summary JSON",
+        "text097": "Transactions JSON",
+        "text098": "Support tickets",
+        "text099": "Open and recent tickets",
+        "text100": "Open support ticket",
+        "text101": "Open ticket",
+        "text102": "Subject",
+        "text103": "Message",
+        "text104": "Account profile",
+        "text105": "Full name",
+        "text106": "Company",
+        "text107": "Phone",
+        "text108": "Email address is managed during authentication.",
+        "text109": "Save account changes",
+        "text110": "Account summary",
+        "text111": "Account created",
+        "text112": "No data yet.",
+        "text113": "Manage subscriptions, ERP admins, usage, settings, and platform downloads from one customer workspace.",
+        "text115": "Support ticket opened. We will track it here.",
+        "text116": "New password and confirmation do not match.",
+        "text117": "Password changed successfully.",
+        "text118": "Unable to change password.",
+        "text119": "Search available ERP products, compare monthly pricing, and subscribe when you are ready. Seat setup is handled after the ERP is created.",
+        "text120": "Filter",
+        "text121": "All categories",
+        "text122": "Search by ERP name, category, or workflow",
+        "text123": "No ERP products found",
+        "text124": "Try a different search term or category.",
+        "text125": "Website visits",
+        "text126": "Page views",
+        "text127": "Unique visitors",
+        "text128": "Active users",
+        "text129": "Website traffic",
+        "text130": "Average session",
+        "text131": "Bounce rate",
+        "text132": "Activity recorded",
+        "text133": "per month",
+        "text134": "No support tickets yet",
+        "text135": "Open a ticket when you need help with billing, access, setup, or ERP operation.",
+        "text136": "Priority",
+        "text137": "Updated",
+        "text138": "Low",
+        "text139": "Normal",
+        "text140": "High",
+        "text141": "Urgent",
+        "text142": "Describe what happened, which ERP is affected, and what you already tried.",
+        "text143": "Change password",
+        "text144": "Current password",
+        "text145": "New password",
+        "text146": "Confirm new password",
+        "text147": "Update password",
+        "text148": "No notifications yet.",
+        "text149": "Resolve",
+        "text150": "Reset your password",
+        "text151": "Enter the email address associated with your account and we'll send you a link to reset your password.",
+        "text152": "Check your email",
+        "text153": "If an account exists with that email address, we've sent password reset instructions. Please check your inbox and spam folder.",
+        "text154": "Back to sign in",
+        "text155": "Send reset link",
+        "text156": "This password reset link is invalid or has expired. Please request a new one.",
+        "text157": "End subscription now",
+        "text158": "Pricing plan",
+        "text159": "Explore more",
+        "text160": "Notification Preferences",
+        "text161": "Receive system alerts and updates",
+        "text162": "Receive marketing and promotional emails",
+        "text163": "Update Password",
+        "text164": "Change your account password securely.",
+        "text165": "Change Password",
+        "text166": "Cancel",
+        "text167": "Back to tickets",
+        "text168": "Support team",
+        "text172": "Send reply",
+        "text173": "Requests",
+        "text174": "Tickets",
+        "text175": "Subscription requests",
+        "text169": "You",
+        "text170": "Your reply",
+        "text171": "Write your reply to the support team...",
+        "text176": "No subscription requests yet",
+        "text177": "Product subscription and demo requests will appear here after you submit them.",
+        "text178": "You can only have 3 open support tickets at a time. Reply to or wait for resolution on existing tickets before opening a new one.",
+        "text179": "Reply sent. We will notify you when support responds.",
+        "text180": "Unable to send your reply right now.",
+        "text181": "Subscription",
+        "text182": "Billing cycle",
+        "text183": "Date",
+        "text189": "Action required",
+        "text190": "Important notifications",
+        "text191": "Action-required reminders stay here until the underlying subscription issue is resolved.",
+        "text192": "View details",
+        "text193": "Prefer email instead?"
+      },
+      "notifications": {
+        "subscriptionTitle": "{product} subscription",
+        "subscriptionMessage": "{product} status is {status}.",
+        "ticketTitle": "Ticket: {subject}",
+        "ticketMessage": "{subject} is {status}.",
+        "markAllRead": "Mark all read",
+        "resolveAll": "Resolve all available",
+        "read": "Read",
+        "unread": "Unread",
+        "failedResolve": "Unable to resolve notifications.",
+        "failedMarkRead": "Unable to mark notifications as read.",
+        "failedComplete": "Unable to complete this notification."
+      },
+      "activity": {
+        "shipmentsSynced": "{count} shipments synced",
+        "inventoryAvailable": "{count} inventory records available",
+        "ticketsTracked": "{count} support tickets tracked",
+        "healthCheckPassed": "{product} health check passed"
+      },
+      "planActions": {
+        "moveTo": "Move to {plan}",
+        "extendPlan": "Extend plan",
+        "requestChange": "Request {plan}",
+        "convertAnnual": "Convert to annual",
+        "convertMonthly": "Convert to monthly",
+        "pendingRequest": "A subscription request for this ERP is already awaiting admin review. Plan actions are available again after it is reviewed.",
+        "downgradeNotAllowed": "Trial not available",
+        "approvalHint": "Plan changes require admin approval. You will complete checkout with your payment receipt.",
+        "cancelDisabledHint": "Contact support to cancel your subscription."
+      },
+      "planChangeDialog": {
+        "extendTitle": "Extend {plan} plan?",
+        "extendBody": "You will go to checkout to submit payment and request a plan extension. An admin will review and approve it.",
+        "changeTitle": "Request {plan} plan?",
+        "changeBody": "You will go to checkout to submit payment and request this plan change. An admin must approve before it takes effect.",
+        "cancel": "Cancel",
+        "confirm": "Continue to checkout"
+      },
+      "detailTabs": {
+        "status": "Status & activity",
+        "sharing": "Data sharing",
+        "subscription": "Subscription",
+        "settings": "Names & settings",
+        "downloads": "Downloads"
+      },
+      "tenantWorkspace": {
+        "eyebrow": "ERP workspace",
+        "title": "Your ERP systems",
+        "description": "Choose an ERP system, manage its locations, and control access from one place.",
+        "systemCount": "{count} ERP {count, plural, one {system} other {systems}}",
+        "systemSwitcher": "ERP systems",
+        "chooseSystem": "Choose an ERP system",
+        "searchSystems": "Search by system, product, or system code",
+        "noSystemsFound": "No ERP systems match your search.",
+        "closeSwitcher": "Close ERP system switcher",
+        "tenantCount": "{count} {count, plural, one {location} other {locations}}",
+        "capacity": "Locations included in your plan",
+        "renews": "Next renewal",
+        "dataMode": "Data-sharing status",
+        "shared": "Master data sharing is set up",
+        "independent": "No data sharing set up",
+        "manageSharing": "Open data sharing settings",
+        "closeSharing": "Back to system overview",
+        "backToManagement": "Back to system management",
+        "tenantsTitle": "Locations",
+        "tenantsDescription": "Review the locations currently attached to this ERP system.",
+        "locationDetailsTitle": "Location details",
+        "locationDetailsDescription": "Use a clear name and optional note to identify this location in your ERP system.",
+        "locationDetailsHint": "Add a clear display name and optional description for each location here.",
+        "editLocationDetails": "Name & description",
+        "locationDisplayName": "Display name",
+        "locationDescription": "Location description (optional)",
+        "locationDescriptionPlaceholder": "e.g. Yangon office — main warehouse",
+        "cancelLocationDetails": "Cancel",
+        "saveLocationDetails": "Save details",
+        "locationDetailsUpdated": "Location details saved.",
+        "locationDetailsUpdateFailed": "Unable to save location details.",
+        "ready": "Ready",
+        "selected": "Selected",
+        "addTenantCard": "Add another location",
+        "slotsRemaining": "{count} {count, plural, one {location slot remaining} other {location slots remaining}}",
+        "manageTitle": "Manage system",
+        "sections": {
+          "status": "Review access, subscription status, and recent system activity.",
+          "sharing": "Choose the master data that locations share.",
+          "subscription": "Review your plan, billing cycle, renewal date, and access.",
+          "downloads": "Use this ERP on a computer, phone, tablet, or in a web browser."
+        }
+      },
+      "billingCenter": {
+        "navLabel": "Plans & billing",
+        "activePlans": "Active plans",
+        "pendingRequests": "Pending requests",
+        "nextRenewal": "Next renewal",
+        "notScheduled": "Not scheduled",
+        "subscriptionsTitle": "Subscription plans",
+        "noSubscriptions": "No subscriptions yet",
+        "noSubscriptionsBody": "Choose an ERP product to start a subscription request.",
+        "monthly": "Monthly",
+        "annual": "Annual",
+        "monthlyEquivalent": "Monthly equivalent",
+        "renewalDate": "Renewal date",
+        "managePlan": "Manage plan and billing",
+        "requestsTitle": "Subscription requests",
+        "noRequests": "No subscription requests",
+        "noRequestsBody": "New purchases, renewals, and plan changes will appear here.",
+        "standard": "Standard",
+        "submittedOn": "Submitted {date}",
+        "loadMore": "Load more",
+        "totalPaid": "Total confirmed payments",
+        "paymentsTitle": "Payment history",
+        "noPayments": "No payments recorded",
+        "noPaymentsBody": "Submitted and confirmed subscription payments will appear here.",
+        "paymentProduct": "Product and plan",
+        "paymentAmount": "Amount",
+        "paymentDate": "Payment date",
+        "paymentStatus": "Status",
+        "receipt": "Receipt",
+        "viewReceipt": "View receipt"
+      },
+      "billingCycle": {
+        "title": "Choose billing cycle",
+        "current": "Current billing cycle: {cycle}",
+        "perMonth": "per month",
+        "perMonthAnnual": "per month, billed annually",
+        "billedAnnually": "Annual payment: {amount}",
+        "extensionDescription": "Your existing {remainingDays} paid days are kept. {months} calendar months will be added after {currentDate}, moving your renewal date to {newDate}.",
+        "planChangeDescription": "You are requesting the {plan} plan. Your existing {remainingDays} paid days are kept, and {months} calendar months will be added after {currentDate}. After admin approval, your renewal date will be {newDate}."
+      },
+      "subscriptionAccess": {
+        "attentionRequired": "Subscription needs attention",
+        "manageRequiredTitle": "Subscription action required",
+        "managePausedBody": "ERP access is paused. Open Subscription to resume access or cancel the subscription.",
+        "manageCancelledBody": "ERP access is cancelled. Open Subscription to reactivate it while your paid period is still valid.",
+        "manageButton": "Manage subscription",
+        "pause": "Request pause",
+        "pauseTitle": "Request a subscription pause?",
+        "pauseBody": "Your request will be sent for review. If it is approved, ERP access will pause. When access is restored, your paid period will be extended by the same number of days.",
+        "pauseRequested": "Pause request submitted for administrator review.",
+        "pauseRequestFailed": "Unable to submit the pause request.",
+        "cancel": "Cancel subscription",
+        "cancelTitle": "Cancel this subscription?",
+        "cancelBody": "Access to this ERP system will end immediately. Your subscription, locations, accounts, and payment history will be kept.",
+        "cancelHint": "Cancelling keeps your data and subscription record, but ends access to this ERP system immediately.",
+        "cancelled": "Subscription cancelled and ERP location access revoked.",
+        "cancelFailed": "Unable to cancel this subscription.",
+        "reactivate": "Reactivate access",
+        "reactivateTitle": "Reactivate this subscription?",
+        "reactivateBody": "Your paid period is valid through {date}. We will check this ERP system and its locations before restoring access.",
+        "reactivateHint": "You can restore access while the existing paid subscription period remains valid.",
+        "reactivated": "Subscription and ERP location access reactivated.",
+        "reactivateFailed": "Unable to reactivate this subscription.",
+        "pausedDays": "Paid time preserved from earlier pauses: {days} day(s).",
+        "scheduledFor": "Cancellation is scheduled for {date}. ERP access is currently unavailable.",
+        "expiredHint": "This paid period has expired. Submit a renewal request before ERP access can be restored.",
+        "accountActionsDisabled": "ERP account changes are unavailable while system access is inactive. Renew or reactivate the subscription first."
+      },
+      "lumiAnalytics": {
+        "title": "Subscription overview",
+        "description": "This overview uses your subscription, account, and request records in Lumi.",
+        "accessState": "Access state",
+        "daysRemaining": "Paid days remaining",
+        "daysSubscribed": "Days subscribed",
+        "pendingRequests": "Pending requests",
+        "approvedRequests": "Approved requests",
+        "totalRequests": "All requests"
+      },
+      "downloadsPanel": {
+        "title": "Use your software",
+        "description": "Choose how you want to use {product}.",
+        "desktopTitle": "Desktop app",
+        "desktopDescription": "Download and install the software on a work computer.",
+        "mobileTitle": "Mobile app",
+        "mobileDescription": "Download the app for phones and tablets used by your team.",
+        "webTitle": "Web browser",
+        "webDescription": "Open the subscribed software directly in a web browser.",
+        "preparing": "Preparing...",
+        "getSecureLink": "Get secure link",
+        "disabledHint": "Downloads are available when your subscription and ERP access are active.",
+        "downloadFailed": "Unable to prepare the download link."
+      },
+      "activityCard": {
+        "title": "Recent Activity",
+        "emptyTitle": "No recent activity",
+        "emptyBody": "User actions will appear here once the system is used.",
+        "loadMore": "Load more",
+        "loadingMore": "Loading more"
+      },
+      "modules": {
+        "Receiving": "Receiving",
+        "Inventory": "Inventory",
+        "Dispatch": "Dispatch",
+        "Finance": "Finance",
+        "Reports": "Reports",
+        "Customer portal": "Customer portal"
+      },
+      "logoutDialog": {
+        "title": "Log out of customer portal?",
+        "body": "You will leave this customer workspace. You can sign back in any time with your account email and password.",
+        "cancel": "Stay signed in",
+        "confirm": "Log out"
+      },
+      "tenantCreation": {
+        "title": "Add location",
+        "intro": "Add another location to this ERP system.",
+        "capacity": "{used} of {limit} locations in use",
+        "remaining": "{count} location slot(s) remaining",
+        "systemName": "ERP system name",
+        "systemNameHint": "This name is shown for this ERP system across its locations.",
+        "tenantName": "New location name",
+        "tenantNamePlaceholder": "e.g. Lashio Branch",
+        "isolationNote": "The new location has its own database. Existing data is not copied automatically.",
+        "sharingNote": "You can configure shared data after the location is created.",
+        "cancel": "Cancel",
+        "create": "Create location",
+        "creating": "Creating location...",
+        "limitReached": "All {limit} locations included in this plan are in use.",
+        "inactive": "Renew or reactivate this subscription before adding a location.",
+        "success": "Location created. You can configure shared data when you are ready.",
+        "error": "Unable to create location."
+      },
+      "packageTracking": {
+        "title": "Website package tracking",
+        "system": "ERP system",
+        "enable": "Enable website package tracking",
+        "manage": "Manage website package tracking",
+        "description": "Choose which locations customers can track on your website.",
+        "setupHelp": "Set up tracking for this ERP system. Choose the locations to show, then save your settings.",
+        "unavailable": "Website package tracking is not available for this system’s current subscription. Return to the system overview to review your plan."
+      },
+      "navigation": {
+        "website": "Visit Lumi website",
+        "websiteHint": "Open the Lumi website in a new tab",
+        "newTab": "Opens in a new tab"
+      },
+      "tenantSharing": {
+        "admin": {
+          "title": "Data sharing",
+          "description": "Monitor current connections, resolve issues, and review stopped sharing groups.",
+          "refresh": "Refresh",
+          "newGroup": "New group",
+          "counts": {
+            "current": "Current groups",
+            "active": "Active",
+            "attention": "Needs attention",
+            "stopped": "Stopped"
+          },
+          "search": "Search group, customer, tenant or data type",
+          "statusFilter": "Filter sharing status",
+          "allStatuses": "All statuses",
+          "loadFailed": "Unable to refresh sharing groups.",
+          "loading": "Loading sharing groups…",
+          "empty": "No sharing groups yet. Create a group to choose tenants and data to share.",
+          "currentGroups": "Current sharing groups",
+          "dateUnavailable": "Date unavailable",
+          "tenants": "{count} tenants",
+          "connections": "{count} connections",
+          "updated": "Updated {date}",
+          "settings": "Group settings",
+          "moreConnections": "+{count} more",
+          "hideDetails": "Hide connections",
+          "viewDetails": "View connections",
+          "customer": "Customer",
+          "subscription": "Subscription",
+          "noSubscription": "No subscription linked",
+          "noCurrentMatches": "No current groups match these filters.",
+          "history": "Stopped groups ({count})",
+          "historyHelp": "Stopped groups keep their name, customer and dates. Previous tenants and connection rules are not retained by the current system. Create a new group to share again.",
+          "clearFilters": "Clear search and filters",
+          "activateConfirm": "Activate sharing for “{name}”? Review the data direction and receiver permissions first."
+        },
+        "connections": {
+          "duplicateResource": "Each data type can be used in only one connection in this group. Edit the existing connection to change its direction or receivers.",
+          "uniqueResources": "Choose each data type in one connection only. Goods and Goods Type must stay together in that connection.",
+          "resourceUsed": "Used in another connection",
+          "editNamed": "Edit connection {number}",
+          "back": "Back to connections",
+          "editTitle": "Edit tenant connection",
+          "editHelp": "Change this connection, then save. Your other connections will keep their current settings.",
+          "save": "Save connection",
+          "description": "Connect your tenants first, then choose how they share data. Add separate connections for different locations or data types.",
+          "tenantsTitle": "Your tenants",
+          "tenantsHelp": "Choose a source and receiving tenants below. Each connection can share a different set of data.",
+          "connection": "Connection {number}",
+          "from": "From tenant",
+          "to": "To tenants",
+          "chooseSource": "Choose a source tenant",
+          "chooseTargets": "Choose receiving tenants",
+          "behavior": "Data direction and editing permissions",
+          "one_way": "One-way · receivers manage their own records",
+          "one_wayHelp": "The source sends its records to receivers. Receivers can manage their own records, but received copies stay locked.",
+          "two_way": "Two-way sharing · each side manages its own records",
+          "two_wayHelp": "Both sides send their own records. Each record can be edited or deleted only at the tenant that created it, even with two-way sharing.",
+          "read_only": "One-way · read-only receivers",
+          "read_onlyHelp": "The source manages its own records. Receivers cannot create, edit or delete records of the selected data types, including their existing originals.",
+          "data": "Data to share on this connection",
+          "initialData": "When sharing starts",
+          "add": "Add tenant connection",
+          "remove": "Remove connection {number}",
+          "incomplete": "Choose a source, at least one different receiving tenant, and data to share for every connection.",
+          "sourceSettings": "For the same source and data type, use the same receiver permissions and initial-copy option across connections.",
+          "strictSource": "A read-only receiver cannot also send the same data type. Change its permissions or remove its outbound connection.",
+          "goodsDependency": "Goods need matching goods-type connections with the same source, receivers and initial copying.",
+          "ownership": "While sharing is active, copied business records can be edited or deleted only at their original tenant. Receiving a copy does not transfer ownership. If another connection makes a tenant read-only for the same data type, that lock takes priority.",
+          "rulesTitle": "What this connection allows",
+          "dataFlow": "Data flow",
+          "permissionsAt": "Permissions at {tenant}",
+          "receiversPlaceholder": "selected receivers",
+          "one_wayFlow": "{source} sends to {targets}. This connection sends nothing back.",
+          "two_wayFlow": "{source} exchanges data with each receiver ({targets}). Receivers do not exchange data directly with one another.",
+          "read_onlyFlow": "{source} sends to {targets}. This connection sends nothing back.",
+          "one_waySource": "Can create, edit and delete its own records. Those changes update the copies at the receivers.",
+          "two_waySource": "Can create, edit and delete its own records. Copies received from other tenants cannot be edited or deleted here.",
+          "read_onlySource": "Can create, edit and delete its own records. Those changes update the copies at the receivers.",
+          "one_wayReceivers": "Can create, edit and delete their own records. Copies from the source cannot be edited or deleted here. Their own records are not sent back by this connection.",
+          "two_wayReceivers": "Each receiver can create, edit and delete its own records; changes go back to the source. Copies from the source cannot be edited or deleted here.",
+          "read_onlyReceivers": "Cannot create, edit or delete any records of the selected data types. This also locks their own records created before connecting.",
+          "favoriteException": "These editing rules apply to business records. Favorites remain personal and editable by their user. A favorite is copied only when its referenced record is available at the receiver."
+        },
+        "picker": {
+          "help": "Add the locations that will share data. You can change the name shown for each location whenever needed.",
+          "count": "{count} of {total} locations selected",
+          "available": "Locations you can add",
+          "search": "Search locations",
+          "addNamed": "Add {name} to this setup",
+          "add": "Add",
+          "allIncluded": "All locations are included. Remove a location if it should not take part.",
+          "noMatches": "No available locations match your search.",
+          "included": "Locations in this setup",
+          "includedHelp": "The sharing rules below apply to these locations.",
+          "removeNamed": "Remove {name} from this setup",
+          "remove": "Remove",
+          "details": "Change display name and note",
+          "empty": "No locations selected",
+          "emptyHelp": "Add locations from the list on the left to start this setup.",
+          "minimum": "Include at least two locations to configure sharing.",
+          "ready": "Locations selected. Choose their shared data below."
+        },
+        "eyebrow": "ERP systems",
+        "title": "Set up shared master data",
+        "description": "Choose the master data to share, its source location, and the locations that receive it. Each location keeps a separate database.",
+        "routes": {
+          "from": "Source location",
+          "to": "Receiving locations",
+          "connection": "Connection {number}",
+          "addSource": "Add a source",
+          "removeNamed": "Remove {resource} connection from {source}",
+          "empty": "Add a source location, then choose where its records should be copied.",
+          "chooseDestination": "Choose at least one receiving location.",
+          "preview": "{source} → {destinations}",
+          "incomplete": "Choose data, then set a source and at least one receiving location for every connection.",
+          "noLoops": "For each data type, data must move in one direction. A receiving location cannot send the same data back to any upstream location.",
+          "circular": "This data flow forms a loop. Remove the return connection or choose a different source.",
+          "goodsDependency": "Goods can be copied only where their goods types are also copied. Match those connections before saving.",
+          "matchGoods": "Match goods-type locations",
+          "safety": "Copied records must be edited in their original location. Resolve duplicate record codes before copying."
+        },
+        "workspace": {
+          "eyebrow": "Data sharing",
+          "title": "Data-sharing settings",
+          "description": "Choose the master data to share, where it comes from, and where it goes. Each location keeps its own database.",
+          "backToSystem": "Back to system overview",
+          "navigation": "Navigation in customer portal",
+          "systemOverview": "System overview",
+          "systemUnavailable": "This ERP system is unavailable. Return to the system overview to choose a system.",
+          "selectSystem": "Choose an ERP system",
+          "selectSystemDescription": "Choose the ERP system whose locations you want to configure.",
+          "erpSystem": "ERP system",
+          "independentDatabases": "Independent location databases",
+          "tenantLocations": "Locations",
+          "tenantLocationsDescription": "Each location has its own database. Select the locations that will share master data.",
+          "tenantCount": "{count} {count, plural, one {location} other {locations}}",
+          "included": "Included",
+          "independent": "Independent",
+          "tenantSelectionHelp": "Choose at least two locations. You can give each one a familiar display name.",
+          "configurationTitle": "Set up sharing rules",
+          "configurationDescription": "Choose the locations and master data, then connect each source to its receiving locations.",
+          "stepOne": "1. Select data",
+          "baseData": "Master data to share",
+          "baseDataDescription": "Choose the types of master data that these locations should share.",
+          "stepTwo": "2. Set the data flow",
+          "syncToMaster": "Source and receiving locations",
+          "syncToMasterDescription": "A location can receive the same data type from several sources. For example, A → C and B → C. Add one connection for each source.",
+          "masterTenant": "Source location",
+          "syncMode": "Initial data option",
+          "noBaseData": "Select master data first",
+          "noBaseDataDescription": "Select a data type, then add its source and receiving locations.",
+          "saveConfiguration": "Save sharing setup"
+        },
+        "groupTenants": "Set up locations",
+        "groupDatabases": "Set up location data sharing",
+        "updateGrouping": "Update sharing setup",
+        "defaultGroupSuffix": "data sharing",
+        "planCoverage": "Your plan currently covers {count} locations.",
+        "systemName": "Sharing setup name",
+        "tenantTabs": "Location display names",
+        "tenantTabsDescription": "Give every location a clear short name, such as YGN-LSO, and an optional note.",
+        "labelPlaceholder": "e.g. YGN-LSO",
+        "descriptionPlaceholder": "Optional note",
+        "labelAria": "{name} label",
+        "descriptionAria": "{name} description",
+        "sharedModels": "Shared data and initial copy",
+        "sharedModelsDescription": "Choose the source location and where its data should go. You can copy existing records or share only future changes.",
+        "selectAuthority": "Choose source location",
+        "saving": "Saving...",
+        "save": "Save setup",
+        "cancel": "Cancel",
+        "edit": "Edit",
+        "activate": "Activate",
+        "separate": "Stop sharing",
+        "empty": "Set up sharing for a subscription with two or more locations.",
+        "from": "from",
+        "policyNewDataOnly": "Future changes only",
+        "policyMigrate": "Copy existing records",
+        "separateConfirm": "Stop sharing for {name}? Existing data stays in every location, but future shared changes stop.",
+        "wizard": {
+          "title": "Set up data sharing",
+          "description": "Choose the locations, data, and data flow. Nothing moves until you activate the setup.",
+          "steps": {
+            "1": "Choose locations",
+            "2": "Choose shared data",
+            "3": "Review"
+          },
+          "nameHelp": "Use a clear name your team will recognize for this sharing setup.",
+          "independentDatabase": "Separate location database",
+          "tabLabel": "Location short label",
+          "descriptionLabel": "Description",
+          "displayFieldsHint": "These fields only change how the location tab is displayed.",
+          "sourceTenant": "Source location",
+          "sourceTenantHelp": "This location supplies the original records for this type of master data.",
+          "existingData": "Existing data",
+          "existingDataHelp": "Choose whether to copy existing records to receiving locations or leave them unchanged.",
+          "copyDirection": "Copy existing data from {source}, then share future changes with the selected receiving locations.",
+          "futureOnlyDirection": "Keep existing data unchanged. After activation, share only new changes from {source}.",
+          "reviewTitle": "Review before saving",
+          "reviewBody": "Saving creates the setup only. Activate it separately after reviewing these choices.",
+          "groupSummary": "Location group",
+          "dataSummary": "Shared data sources",
+          "activationNote": "No data is copied until you activate this setup. Every location database remains separate.",
+          "back": "Back",
+          "continue": "Continue",
+          "finish": "Save setup"
+        },
+        "onboarding": {
+          "title": "Share only the master data your locations need",
+          "body": "Keep each location database separate while selected master data stays consistent where you choose.",
+          "safety": "Review the setup before activation. Stopping sharing keeps the existing data at every location.",
+          "start": "Set up data sharing",
+          "moreTenantsTitle": "Add another location to start sharing",
+          "moreTenantsBody": "Data sharing is available when this ERP system has at least two locations.",
+          "planTitle": "Your current plan uses one location",
+          "planBody": "Move to a multi-location plan before configuring data sharing across locations.",
+          "addTenant": "Add location",
+          "steps": {
+            "1": {
+              "title": "Choose locations",
+              "body": "Select two or more locations and give each one a clear display name."
+            },
+            "2": {
+              "title": "Choose data",
+              "body": "Choose the master-data types that should stay consistent."
+            },
+            "3": {
+              "title": "Review and activate",
+              "body": "Confirm the source, receiving locations, and initial data option before data is copied."
+            }
+          }
+        },
+        "summary": {
+          "activeBody": "The selected master data is being shared across these locations.",
+          "readyBody": "This setup is saved. Review it, then activate it when you are ready.",
+          "copyingBody": "Initial data is being checked and copied. Sharing will become active when the required deliveries finish. You can leave this page and return later.",
+          "connectedTenants": "Locations in this group",
+          "sharedData": "Shared data",
+          "resourceCount": "{count} selected",
+          "source": "Source: {tenant}",
+          "copyExisting": "Copy existing records from each sending tenant, then sync future changes. When reconnecting, edits or deletions made to received copies while disconnected are replaced by the original tenant’s current data.",
+          "futureOnly": "Skip the initial copy. After activation, new records and later edits or deletions are synced in the selected direction.",
+          "syncIssue": "This sharing setup needs attention. Review the configuration or contact support."
+        },
+        "separation": {
+          "title": "Stop sharing data?",
+          "body": "{name} will stop sharing future changes. Existing records remain in each location database.",
+          "confirm": "Stop sharing"
+        },
+        "statuses": {
+          "active": "Active",
+          "bootstrapping": "Preparing shared data",
+          "error": "Needs attention",
+          "separated": "Separated",
+          "ready": "Ready to activate"
+        },
+        "resources": {
+          "customer": {
+            "label": "Customers",
+            "description": "Customer names, contact details, and addresses"
+          },
+          "company": {
+            "label": "Companies",
+            "description": "Company profiles and settings"
+          },
+          "goodsType": {
+            "label": "Goods types",
+            "description": "Goods categories and types"
+          },
+          "goods": {
+            "label": "Goods",
+            "description": "Goods codes, names, and related records"
+          },
+          "employee": {
+            "label": "Employees",
+            "description": "Employee names and directory details"
+          },
+          "truck": {
+            "label": "Trucks",
+            "description": "Vehicle and fleet details"
+          },
+          "favorite": {
+            "label": "My favorites",
+            "description": "Mix only your customer, company and goods favorites between locations you own. Referenced records must already be available there. Your local choices stay personal."
+          }
+        },
+        "seedOptions": {
+          "copyAuthority": "Copy existing records, then sync changes",
+          "newDataOnly": "Skip initial copy; sync future changes"
+        },
+        "success": {
+          "updated": "Sharing setup updated. Activate it when you are ready.",
+          "saved": "Sharing setup saved. Activate it when you are ready.",
+          "activated": "Data sharing is active.",
+          "activationQueued": "Initial copying is queued. Sharing will become active when copying finishes.",
+          "separated": "Data sharing stopped. Existing data was kept at every location."
+        },
+        "errors": {
+          "selectionRequired": "Choose at least two locations and one type of data to share.",
+          "nameRequired": "Enter a name for this sharing setup.",
+          "tenantsRequired": "Choose at least two locations and give each one a display name.",
+          "resourcesRequired": "Choose at least one type of data to share.",
+          "updateFailed": "Unable to save the sharing setup."
+        }
+      }
+    }
+  },
+  "opsAdmin": {
+    "title": "Admin console",
+    "subtitle": "Manage users, ERP subscriptions, and how customer systems are tracked. Data is loaded from your API under `/api/admin/…` (proxied to Django `/api/admin/…`).",
+    "logout": "Sign out",
+    "backPortal": "Customer portal",
+    "loading": "Loading…",
+    "loadError": "Could not load console data. Add endpoints such as `GET /api/admin/overview/` or `GET /api/admin/dashboard/` on your backend.",
+    "statsUsers": "Users",
+    "statsCustomers": "Customers",
+    "statsSubscriptions": "Subscriptions",
+    "statsSystems": "Systems tracked",
+    "sectionSubscriptions": "ERP subscriptions by product",
+    "sectionUsers": "Users",
+    "empty": "No rows to show.",
+    "colProduct": "Product",
+    "colCount": "Count",
+    "colName": "Name",
+    "colEmail": "Email",
+    "colRole": "Role",
+    "apiHint": "Expected JSON shapes: overview with optional `total_users`, `total_customers`, `active_subscriptions`, `systems_tracked`, and `subscriptions_by_product` (array of `{ product_slug, product_name, count }`). Users: `{ results: [...] }` from `GET /api/admin/users/`."
+  },
+  "adminPanel": {
+    "layout": {
+      "adminPanel": "Admin Panel",
+      "dashboard": "Dashboard",
+      "erpProducts": "ERP Products",
+      "insights": "Insights",
+      "users": "User Management",
+      "demoRequests": "Subscription Requests",
+      "subscriptionRequests": "Subscription Requests",
+      "supportTickets": "Support Tickets",
+      "erpInstances": "ERP Instances",
+      "backToSite": "Back to Site",
+      "logout": "Logout",
+      "admin": "Admin",
+      "notifications": "Notifications",
+      "noNotifications": "No active notifications.",
+      "markDone": "Mark as read",
+      "actionRequired": "Action required",
+      "view": "View details"
+    },
+    "dashboard": {
+      "totalUsers": "Total Users",
+      "customers": "Customers",
+      "activeSubscriptions": "Active Subscriptions",
+      "systemsTracked": "Systems Tracked",
+      "growth": "growth",
+      "erpProductStatus": "ERP Product Status",
+      "activeProducts": "Active Products",
+      "inactiveProducts": "Inactive Products",
+      "totalSubscriptions": "Total Subscriptions",
+      "product": "Product",
+      "subscriptions": "Subscriptions",
+      "status": "Status",
+      "active": "Active",
+      "inactive": "Inactive",
+      "noProductsYet": "No products yet.",
+      "recentActivity": "Recent Activity",
+      "newUser": "New user",
+      "registered": "registered",
+      "noRecentActivity": "No recent activity.",
+      "trafficOverview": "Traffic Overview",
+      "websiteVisits": "Website Visits",
+      "pageViews": "Page Views",
+      "uniqueVisitors": "Unique Visitors",
+      "bounceRate": "Bounce Rate",
+      "noTrafficData": "No traffic data yet. Ensure the admin overview or website-traffic API returns metrics.",
+      "trafficUpdated": "Last updated",
+      "customerGrowth": "Customer Growth",
+      "customerGrowthTrend": "Customer growth trend over the last 6 months.",
+      "months": "months"
+    },
+    "products": {
+      "erpProductManager": "ERP Product Manager",
+      "productsListed": "products listed",
+      "addProduct": "Add Product",
+      "createNewProduct": "Create New Product",
+      "editProduct": "Edit Product",
+      "name": "Product Name",
+      "slug": "URL Slug",
+      "category": "Category",
+      "summary": "Summary",
+      "monthlyPrice": "Monthly Price (MMK)",
+      "billingCycle": "Billing Cycle",
+      "monthly": "Monthly",
+      "annual": "Annual",
+      "monthlyPerMonth": "Monthly ($/mo)",
+      "annualPerMonth": "Annual ($/mo)",
+      "monthlyPerMonthHint": "Per month when the customer pays month-to-month (e.g. 19.99).",
+      "annualPerMonthHint": "Per month on a yearly subscription; yearly invoice = this rate × 12 (e.g. 17.99 → 215.88/yr).",
+      "pricingPlanRatesHelp": "Monthly is the standard month-to-month rate. Annual is the lower per-month rate when the customer commits for a year.",
+      "yearlyInvoice": "{amount}/year billed",
+      "yearly": "Yearly",
+      "sortOrder": "Sort Order",
+      "activeStatus": "Active",
+      "features": "Features",
+      "featurePlaceholder": "Feature description",
+      "addFeature": "Add Feature",
+      "manuals": "Manuals",
+      "manualTitle": "Manual title",
+      "manualUrl": "URL or path",
+      "addManual": "Add Manual",
+      "version": "Version",
+      "iconKey": "Icon Key",
+      "iconKeyPlaceholder": "Icon Key",
+      "productDetail": "Product Detail",
+      "addProductDetail": "Add Product Detail",
+      "translations": "Translations",
+      "addTranslation": "Add Translation",
+      "viewDetail": "View details",
+      "backToList": "Back to products",
+      "productDetails": "Product details",
+      "inactiveStatus": "Inactive",
+      "hideProduct": "Deactivate",
+      "showProduct": "Activate",
+      "published": "Published",
+      "draft": "Draft",
+      "publishedAt": "Published at",
+      "noTranslations": "No translations configured.",
+      "noPricingPlans": "No pricing plans configured.",
+      "noModules": "No modules configured.",
+      "noManuals": "No manuals configured.",
+      "unableToLoad": "Unable to load product details.",
+      "loadingDetail": "Loading product details…",
+      "tagline": "Tagline",
+      "description": "Description",
+      "pricingPlans": "Pricing Plans",
+      "addPricingPlan": "Add Pricing Plan",
+      "tier": "Tier (e.g., business)",
+      "price": "Price",
+      "validFrom": "Valid From",
+      "validTo": "Valid To",
+      "language": "Language",
+      "status": "Status",
+      "sort": "Sort",
+      "slugPlaceholder": "Slug",
+      "section": "Section",
+      "categoryPlaceholder": "Category",
+      "uploading": "Uploading…",
+      "manualSyncFailed": "Product saved, but the Manual page sync failed. Re-save after checking admin access.",
+      "excerpt": "Excerpt",
+      "bodyContent": "Body Content",
+      "steps": "Steps",
+      "addStep": "Add Step",
+      "saveProduct": "Save Product",
+      "saving": "Saving…",
+      "cancel": "Cancel",
+      "edit": "Edit",
+      "delete": "Delete",
+      "deleteConfirm": "Are you sure you want to delete this product?",
+      "productSaved": "Product saved successfully.",
+      "productDeleted": "Product deleted successfully.",
+      "unableToSave": "Unable to save product.",
+      "unableToDelete": "Unable to delete product.",
+      "noProducts": "No products found.",
+      "addFirstProduct": "Create your first ERP product to get started.",
+      "loading": "Loading products…"
+    },
+    "insights": {
+      "insightManager": "Insight Manager",
+      "insightsListed": "insights listed",
+      "addInsight": "Create Insight",
+      "createInsight": "Create Insight",
+      "editInsight": "Edit Insight",
+      "title": "Title",
+      "slug": "URL Slug",
+      "language": "Language",
+      "section": "Section",
+      "category": "Category",
+      "tags": "Tags",
+      "addTag": "Add tag",
+      "addTagPlaceholder": "Type a tag and press Enter",
+      "excerpt": "Excerpt",
+      "body": "Body",
+      "imageUrl": "Cover Image URL",
+      "additionalImages": "Additional Images",
+      "addImage": "Add Image",
+      "readTime": "Read Time",
+      "published": "Published",
+      "draft": "Draft",
+      "isPublished": "Published",
+      "saveInsight": "Save Insight",
+      "saving": "Saving…",
+      "cancel": "Cancel",
+      "edit": "Edit",
+      "delete": "Delete",
+      "deleteConfirm": "Are you sure you want to delete this insight?",
+      "insightSaved": "Insight saved successfully.",
+      "insightDeleted": "Insight deleted successfully.",
+      "unableToSave": "Unable to save insight.",
+      "unableToDelete": "Unable to delete insight.",
+      "noInsights": "No insights found.",
+      "addFirstInsight": "Create your first insight to get started.",
+      "loading": "Loading insights…",
+      "searchPlaceholder": "Search insights…"
+    },
+    "users": {
+      "userManagement": "User Management",
+      "loading": "Loading users...",
+      "usersTotal": "users total",
+      "admin": "admin",
+      "staff": "staff",
+      "customer": "Customer",
+      "editUser": "Edit User",
+      "name": "Name",
+      "email": "Email",
+      "company": "Company",
+      "role": "Role",
+      "actions": "Actions",
+      "edit": "Edit",
+      "delete": "Delete",
+      "save": "Save",
+      "cancel": "Cancel",
+      "deleteConfirm": "Are you sure you want to delete {name}?",
+      "userUpdated": "User updated successfully.",
+      "userDeleted": "User deleted successfully.",
+      "unableToUpdate": "Unable to update user.",
+      "unableToDelete": "Unable to delete user.",
+      "noUsersMatch": "No users match your search.",
+      "noUsersFound": "No users found.",
+      "searchPlaceholder": "Search by name, email…",
+      "all": "All"
+    },
+    "subscriptionRequests": {
+      "title": "Subscription Requests",
+      "subtitle": "Review ERP subscription requests and approve customer subscriptions.",
+      "loading": "Loading subscription requests...",
+      "loadError": "Unable to load subscription requests.",
+      "searchPlaceholder": "Search customer, company, product...",
+      "empty": "No subscription requests to show.",
+      "noRecords": "No subscription requests match your criteria.",
+      "customer": "Customer",
+      "product": "Product",
+      "plan": "Plan",
+      "requested": "Requested",
+      "statusLabel": "Status",
+      "actions": "Actions",
+      "approve": "Approve",
+      "reject": "Reject",
+      "approved": "Subscription request approved and subscription created.",
+      "rejected": "Subscription request rejected.",
+      "approveError": "Unable to approve subscription request.",
+      "rejectError": "Unable to reject subscription request.",
+      "defaultPlan": "Default plan",
+      "subscriptionId": "Subscription #{id}",
+      "status": {
+        "pending": "Pending",
+        "approved": "Approved",
+        "rejected": "Rejected"
+      },
+      "filters": {
+        "all": "All",
+        "pending": "Pending",
+        "approved": "Approved",
+        "rejected": "Rejected"
+      },
+      "billing": {
+        "monthly": "Monthly billing",
+        "annual": "Annual billing"
+      },
+      "table": {
+        "customer": "Customer & Company",
+        "requestedProduct": "Requested Product & Plan",
+        "type": "Request Type",
+        "paymentProof": "Payment Proof",
+        "serverTenant": "Server / Tenant",
+        "requestedAt": "Requested At",
+        "status": "Status",
+        "actions": "Actions"
+      }
+    },
+    "supportTickets": {
+      "title": "Support Tickets",
+      "subtitle": "Reply to customer tickets, resolve issues, and wait for customer follow-up.",
+      "loading": "Loading support tickets...",
+      "loadError": "Unable to load support tickets.",
+      "searchPlaceholder": "Search customer, subject, message...",
+      "empty": "No support tickets to show.",
+      "reply": "Send reply",
+      "resolve": "Mark resolved",
+      "replied": "Reply sent. Waiting for customer response.",
+      "resolved": "Ticket marked as resolved.",
+      "replyError": "Unable to send reply.",
+      "resolveError": "Unable to resolve ticket.",
+      "replyPlaceholder": "Write your reply to the customer...",
+      "replyHint": "Sending a reply marks the ticket as awaiting customer response.",
+      "resolvedHint": "This ticket is resolved. No further replies are needed.",
+      "supportTeam": "Support team",
+      "customer": "Customer",
+      "filters": {
+        "all": "All",
+        "open": "Open",
+        "awaitingCustomer": "Awaiting customer",
+        "inProgress": "In progress",
+        "resolved": "Resolved"
+      },
+      "status": {
+        "open": "Open",
+        "in_progress": "In progress",
+        "awaiting_customer": "Awaiting customer",
+        "resolved": "Resolved"
+      }
+    },
+    "erpInstances": {
+      "title1": "Manage servers across different ERP systems",
+      "createNewInstance": "Create Instance",
+      "allStatus": "All Status",
+      "active": "Active",
+      "inactive": "Inactive",
+      "loading": "Loading ERP instances...",
+      "loadError": "Unable to load ERP instances.",
+      "searchPlaceholder": "Search ERP instances by ID and Name.",
+      "refresh": "Refresh"
+    }
+  },
+  "HomePage": {
+    "eyebrow": "Enterprise ERP Solutions",
+    "title_1": "Intelligent ",
+    "title_2": "ERP solutions ",
+    "title_3": "for modern business ",
+    "title_4": "operations.",
+    "body": "Lumi Compass brings logistics, warehouse, dispatch, customer management, and reporting into one unified enterprise platform.",
+    "primaryCta": "Request a Demo",
+    "primaryNote": "Free consultation",
+    "secondary": "Explore Products",
+    "partners": "Trusted Partners",
+    "systems": "Our Products",
+    "systemsBody": "Purpose-built ERP systems designed for specific business domains.",
+    "insights": "ERP Insights",
+    "insightsSubtitle": "Detailed ERP implementation, operations, and workflow guides for your team.",
+    "whyTitle": "Why Choose Lumi Compass",
+    "whyBody": "Enterprise-grade capabilities that scale with your business.",
+    "heroBenefits": {
+      "streamline": {
+        "title": "Streamline Operations",
+        "body": "Centralize your workflows and eliminate manual bottlenecks across departments."
+      },
+      "visibility": {
+        "title": "Real-Time Visibility",
+        "body": "Monitor inventory, dispatch, and customer activity with live dashboards."
+      },
+      "customer": {
+        "title": "Elevate Customer Service",
+        "body": "Deliver faster responses with customer portals and complete operation history."
+      }
+    },
+    "whyChoose": {
+      "modular": {
+        "title": "Modular Architecture",
+        "body": "Deploy only the modules you need. Scale as your business grows."
+      },
+      "security": {
+        "title": "Enterprise Security",
+        "body": "Role-based access, audit trails, and data protection built in."
+      },
+      "language": {
+        "title": "Multi-Language Support",
+        "body": "Full English and Myanmar language support across all modules."
+      },
+      "customizable": {
+        "title": "Customizable Workflows",
+        "body": "Tailor workflows, reports, and dashboards to match your processes."
+      }
+    },
+    "whatWeDo": {
+      "eyebrow": "What we do",
+      "title": "We connect daily operations into one clear ERP operating system.",
+      "body": "Lumi Compass designs practical ERP workspaces for logistics, warehouse, dispatch, inventory, customer service, and reporting teams. We will assist you in migrating your existing data and facilitate a smooth transition from paper-based or spreadsheet workflows to our digital system, providing full guidance throughout the process.",
+      "cta": "See More About Us",
+      "stats": {
+        "workflows": {
+          "label": "Core workflows",
+          "value": "6+"
+        },
+        "languages": {
+          "label": "Languages",
+          "value": "EN/MM"
+        },
+        "trial": {
+          "label": "Trial period",
+          "value": "60d"
+        }
+      },
+      "services": {
+        "implementation": {
+          "title": "ERP implementation",
+          "body": "We shape the workspace around your processes, branch structure, roles, and approval boundaries."
+        },
+        "workflow": {
+          "title": "Operations workflow",
+          "body": "We link receiving, stock movement, dispatch, documents, and daily task ownership into one workflow."
+        },
+        "portals": {
+          "title": "Customer portals",
+          "body": "We give customers a clean place to manage subscriptions, support tickets, and ERP access."
+        },
+        "reporting": {
+          "title": "Reporting clarity",
+          "body": "We turn activity history into dashboards, audit trails, and decision-ready operational reporting."
+        }
+      }
+    },
+    "heroPanel": {
+      "badge": "Lumi Workspace",
+      "title": "Connected teams, one live workspace",
+      "cardOne": {
+        "label": "Team Alignment",
+        "value": "Realtime",
+        "body": "Finance, operations, and sales work from the same source."
+      },
+      "cardTwo": {
+        "label": "Decision Speed",
+        "value": "Faster",
+        "body": "Clear insights and approvals without switching tools."
+      },
+      "noteTitle": "Built for modern business collaboration",
+      "noteBody": "Track performance, coordinate teams, and scale processes in one platform."
+    },
+    "insightCtas": {
+      "open": "Open Insight",
+      "explore": "Explore"
+    },
+    "businessHelps": {
+      "title": "How It Helps Your Business",
+      "subtitle": "Connecting every process your business needs to control.",
+      "inventory": {
+        "title": "Inventory & Warehouse Management",
+        "body": "Track goods, quantities, warehouse locations, and movement history in a structured workflow."
+      },
+      "dispatch": {
+        "title": "Dispatch & Transport Coordination",
+        "body": "Plan consignments, assign trucks, review routes, and track transport from office to delivery."
+      },
+      "documents": {
+        "title": "Documents & Reporting",
+        "body": "Generate vouchers, review operational history, and prepare reports from live data."
+      }
+    },
+    "cta": {
+      "title": "Ready to transform your operations?",
+      "body": "Get a personalized demo and see how Lumi Compass fits your workflow."
+    },
+    "labels": {
+      "logistics": "Logistics ERP",
+      "warehouse": "Warehouse Mgmt",
+      "fleet": "Fleet Tracking",
+      "theErpPlatform": "The ERP platform built for your business",
+      "available": "Available",
+      "explore": "Explore",
+      "comingSoon": "Coming soon..."
+    }
+  },
+  "checkout": {
+    "eyebrow": "Confirm subscription",
+    "title": "Final Stage: Send Payment Receipt",
+    "subtitle": "Please send your payment receipt to complete the subscription. Our team will review and approve your request shortly.",
+    "integrationNote": "The Pay now button is disabled until you wire your payment provider (KBZ Pay, Wave, CB Bank, bank transfer, etc.).",
+    "backToPricing": "Back to pricing",
+    "loginRequired": "Sign in first to continue to checkout.",
+    "paymentMethodTitle": "Payment method",
+    "paymentMethodBody": "Popular options for customers in Myanmar. You can enable one or more when integrating your gateway.",
+    "billingDetailsTitle": "Billing contact",
+    "billingMonthly": "Monthly billing",
+    "billingAnnual": "Annual billing",
+    "submit": "Submit request",
+    "submitting": "Submitting...",
+    "error": "Could not submit your request right now.",
+    "receiptRequired": "Please upload your payment receipt screenshot.",
+    "fillRequired": "Please fill in all required billing fields.",
+    "tenantAllowanceBelowCurrentUsage": "This plan includes fewer locations than you currently use. Choose a plan that covers all of your current locations.",
+    "error_already_subscribed": "You are already subscribed to this plan.",
+    "error_trial_not_allowed": "Trial is not available while you have an active paid subscription.",
+    "error_plan_downgrade_not_allowed": "Switching to a trial plan is not allowed.",
+    "modes": {
+      "default": {
+        "eyebrow": "Confirm subscription",
+        "title": "Final Stage: Send Payment Receipt",
+        "subtitle": "Please send your payment receipt to complete the subscription. Our team will review and approve your request shortly.",
+        "submit": "Submit request"
+      },
+      "extend": {
+        "eyebrow": "Extend subscription",
+        "title": "Extend your current plan",
+        "subtitle": "Submit your payment receipt to request a renewal extension. An admin will review and extend your renewal date after approval.",
+        "submit": "Submit extension request"
+      },
+      "upgrade": {
+        "eyebrow": "Upgrade subscription",
+        "title": "Upgrade from trial",
+        "subtitle": "Submit your payment receipt to upgrade from trial to a paid plan. An admin must approve before the upgrade takes effect.",
+        "submit": "Submit upgrade request"
+      },
+      "planChange": {
+        "eyebrow": "Plan change request",
+        "title": "Request a plan change",
+        "subtitle": "Submit your payment receipt to request this plan change. An admin must approve before it takes effect.",
+        "submit": "Submit plan change request"
+      },
+      "blockedTrialExtend": {
+        "eyebrow": "Trial plan",
+        "title": "Trial cannot be extended",
+        "subtitle": "Trial subscriptions cannot be extended through checkout. Upgrade to a paid plan instead.",
+        "submit": "Unavailable"
+      },
+      "blockedDowngrade": {
+        "eyebrow": "Plan not available",
+        "title": "Trial plan unavailable",
+        "subtitle": "You cannot switch from a paid plan back to trial.",
+        "submit": "Unavailable"
+      }
+    },
+    "fields": {
+      "company": "Company name",
+      "companyPlaceholder": "Your business Name",
+      "contactName": "Contact name",
+      "phone": "Mobile number",
+      "notes": "Notes"
+    },
+    "summary": {
+      "plan": "Plan",
+      "cycle": "Billing",
+      "tenantAllowance": "Locations included",
+      "tenantCount": "{count} {count, plural, one {location} other {locations}}",
+      "dueToday": "Payment Amount",
+      "bullet1": "Send a screenshot of your payment to the account shown and we will notify you shortly.",
+      "bullet2": "Your subscription will begin once your payment is successfully confirmed.",
+      "bullet3": "You can manage your ERP instances from the customer portal at any time."
+    },
+    "methods": {
+      "kbz": {
+        "title": "KBZ Pay",
+        "description": "Mobile wallet Kpay.",
+        "accountTitle": "KBZ Pay Account",
+        "accountNumber": "09441499934",
+        "accountName": "Kyaw Htet Myat Tun"
+      },
+      "bank": {
+        "title": "Bank transfer",
+        "description": "KBZ Banking (Special Account)",
+        "accountTitle": "KBZ Bank",
+        "accountNumber": "33132533101682501",
+        "accountName": "Yan Chin"
+      }
+    },
+    "paymentDetailsTitle": "Payment Details",
+    "accountTitleLabel": "Account",
+    "accountNumberLabel": "Account Number",
+    "accountNameLabel": "Account Name",
+    "uploadReceiptLabel": "Upload Transfer Receipt Screenshot",
+    "noFileChosen": "No file chosen",
+    "chooseFile": "Choose File"
+  },
+  "AboutPage": {
+    "eyebrow": "About Lumi Compass",
+    "title": "ERP for Myanmar businesses",
+    "body": "Give your teams one place to manage stock, dispatch, and reporting.",
+    "primaryCta": "Talk to us",
+    "secondaryCta": "Explore ERP products",
+    "whatTitle": "What we do",
+    "processTitle": "How we work",
+    "processBody": "Use a 60-day free trial to test a workflow with your team before planning a wider rollout.",
+    "contactTitle": "Talk to Lumi",
+    "contactBody": "Tell us which ERP product you’re considering and what you want to improve. For support, include your Lumi workspace name and a short description of the issue.",
+    "services": {
+      "setup": {
+        "title": "ERP workspace setup",
+        "body": "We configure ERP workspaces around branches, departments, roles, approvals, and the way your team actually works."
+      },
+      "control": {
+        "title": "Logistics workflow control",
+        "body": "We connect receiving, warehouse, dispatch, delivery, and customer updates into one shared operational record."
+      },
+      "portal": {
+        "title": "Customer portal and support",
+        "body": "We provide customer portal flows for subscriptions, tickets, account updates, and controlled ERP access."
+      },
+      "reporting": {
+        "title": "Management reporting",
+        "body": "We turn status, activity history, usage, and KPIs into dashboards leaders can use for daily decisions."
+      }
+    },
+    "process": {
+      "discover": {
+        "title": "Discover",
+        "body": "Understand current workflows, teams, bottlenecks, and the data sources already in use."
+      },
+      "design": {
+        "title": "Design",
+        "body": "Plan workspace access, reports, and customer portal workflows around how your team works."
+      },
+      "launch": {
+        "title": "Launch",
+        "body": "Prepare the trial workspace, onboarding path, and support rhythm for the team."
+      }
+    },
+    "heroPanel": {
+      "title": "Lumi company profile",
+      "body": "Built by Twin Brothers Management System for small and midsize businesses. Available in English and Burmese.",
+      "areas": {
+        "operations": {
+          "title": "Operations",
+          "body": "Track stock, fleet activity, and deliveries in one workspace."
+        },
+        "access": {
+          "title": "Access",
+          "body": "Give teams access to the tools they need by branch and role."
+        },
+        "support": {
+          "title": "Support",
+          "body": "Manage subscriptions and get help through the customer portal."
+        }
+      }
+    },
+    "contact": {
+      "phone": "Phone",
+      "enquiries": "Sales enquiries",
+      "support": "Customer support",
+      "location": "Location",
+      "city": "Yangon, Myanmar"
+    }
+  }
+}
