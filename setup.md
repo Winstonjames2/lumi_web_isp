@@ -12,26 +12,43 @@ The project requires **Node.js 22 or later**, as specified in `package.json`. np
 
 ## Quick start with the Windows launcher
 
-Complete the Supabase section below first. Then open PowerShell in the project folder and run:
+The launcher automatically detects the core project directory and runs regardless of what directory your terminal is currently in or where the repository is located on your PC.
 
+You can run it either via PowerShell or Command Prompt (`cmd`):
+
+### Option A: Via PowerShell
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\setup-and-run.ps1
 ```
+*(You can also execute this command from any folder by passing the full path to `setup-and-run.ps1`)*
+
+### Option B: Via Command Prompt (cmd)
+```cmd
+setup-and-run.cmd
+```
+*(Or double-click `setup-and-run.cmd` directly in Windows File Explorer)*
 
 The launcher performs the following steps:
 
-1. Finds Node.js and confirms that its major version is 22 or newer.
-2. If Node.js is missing or too old, installs Node.js 22 LTS. It uses Windows Package Manager (`winget`) when available and otherwise downloads the current Node 22 installer directly from nodejs.org and verifies its SHA-256 checksum.
-3. Runs `npm ci`, which installs the exact package versions recorded in `package-lock.json`.
-4. Creates `.env` interactively if it is missing.
-5. Starts the development server at <http://localhost:3001>.
+1. Dynamically discovers and navigates to the core project directory.
+2. Checks Node.js and confirms that its major version is 22 or newer.
+3. If Node.js is missing or too old, installs Node.js 22 LTS (via `winget` or direct SHA-256 verified installer).
+4. Ensures dependencies in `node_modules` are ready (runs `npm ci`).
+5. Checks `.env` configuration (prompts to create one from `.env.example` if missing).
+6. Checks if port 3001 is already in use, and starts the development server at <http://localhost:3001>.
 
-Keep the PowerShell window open while using the website. Press `Ctrl+C` in that window to stop the server.
+Keep the terminal window open while using the website. Press `Ctrl+C` in that window to stop the server.
 
 To install only the Node packages without starting the app, use:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\setup-and-run.ps1 -InstallOnly
+```
+
+To force a clean re-installation of dependencies:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\setup-and-run.ps1 -ForceInstall
 ```
 
 ## 1. Set up Supabase

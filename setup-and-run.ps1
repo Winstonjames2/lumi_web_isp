@@ -1,12 +1,65 @@
 [CmdletBinding()]
 param(
-  [switch]$InstallOnly
+  [switch]$InstallOnly,
+  [switch]$ForceInstall
 )
 
 $ErrorActionPreference = 'Stop'
 $minimumNodeMajor = 22
-$projectRoot = Split-Path -Parent $PSCommandPath
+
+function Get-ScriptDirectory {
+  if ($PSScriptRoot) {
+    return $PSScriptRoot
+  }
+  if ($PSCommandPath) {
+    return (Split-Path -Parent $PSCommandPath)
+  }
+  if ($MyInvocation.MyCommand.Path) {
+    return (Split-Path -Parent $MyInvocation.MyCommand.Path)
+  }
+  if ($MyInvocation.MyCommand.Definition -and (Test-Path -LiteralPath $MyInvocation.MyCommand.Definition)) {
+    return (Split-Path -Parent $MyInvocation.MyCommand.Definition)
+  }
+  return (Get-Location).Path
+}
+
+function Find-CoreProjectRoot {
+  # Dynamically search upwards from the script directory or current working directory
+  # to find the directory that contains package.json and next.config.mjs.
+  # This guarantees the core project directory is always located regardless of caller placement or folder structure.
+  $candidates = @(
+    (Get-ScriptDirectory),
+    (Get-Location).Path
+  ) | Where-Object { $_ -and (Test-Path -LiteralPath $_) }
+
+  foreach ($startDir in $candidates) {
+    $current = (Get-Item -LiteralPath $startDir).FullName
+    while ($current) {
+      $pkgJson = Join-Path $current 'package.json'
+      $nextConfigMjs = Join-Path $current 'next.config.mjs'
+      $nextConfigJs = Join-Path $current 'next.config.js'
+
+      if ((Test-Path -LiteralPath $pkgJson) -and ((Test-Path -LiteralPath $nextConfigMjs) -or (Test-Path -LiteralPath $nextConfigJs))) {
+        return $current
+      }
+
+      $parent = Split-Path -Parent $current
+      if (-not $parent -or $parent -eq $current) { break }
+      $current = $parent
+    }
+  }
+
+  # Fallback to the resolved script directory
+  return (Get-Item -LiteralPath (Get-ScriptDirectory)).FullName
+}
+
+# Resolve the project root dynamically
+$projectRoot = Find-CoreProjectRoot
+
+# Set working directory for PowerShell, .NET runtime, and child processes
 Set-Location -LiteralPath $projectRoot
+[System.IO.Directory]::SetCurrentDirectory($projectRoot)
+$env:CD = $projectRoot
 
 function Update-SessionPath {
   $machinePath = [Environment]::GetEnvironmentVariable('Path', 'Machine')
@@ -20,6 +73,10 @@ function Get-NodeExecutable {
 
   $standardPath = Join-Path $env:ProgramFiles 'nodejs\node.exe'
   if (Test-Path -LiteralPath $standardPath) { return $standardPath }
+
+  $localAppDataNode = Join-Path $env:LOCALAPPDATA 'Programs\nodejs\node.exe'
+  if (Test-Path -LiteralPath $localAppDataNode) { return $localAppDataNode }
+
   return $null
 }
 
@@ -27,8 +84,9 @@ function Get-NodeDetails {
   $nodePath = Get-NodeExecutable
   if (-not $nodePath) { return $null }
 
-  $version = (& $nodePath --version).Trim()
-  if ($version -notmatch '^v?(\d+)\.(\d+)\.(\d+)$') {
+  $versionOutput = & $nodePath --version 2>&1
+  $version = ($versionOutput | Out-String).Trim()
+  if ($version -notmatch '^v?(\d+)\.(\d+)\.(\d+)') {
     throw "Could not read a semantic Node.js version from '$version'."
   }
 
@@ -79,33 +137,46 @@ function Install-Node22 {
 }
 
 function Get-NpmExecutable([string]$nodePath) {
-  $nextToNode = Join-Path (Split-Path -Parent $nodePath) 'npm.cmd'
-  if (Test-Path -LiteralPath $nextToNode) { return $nextToNode }
+  if ($nodePath) {
+    $nextToNode = Join-Path (Split-Path -Parent $nodePath) 'npm.cmd'
+    if (Test-Path -LiteralPath $nextToNode) { return $nextToNode }
+  }
   $command = Get-Command npm.cmd -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
   if ($command) { return $command.Source }
+  $commandNpm = Get-Command npm -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
+  if ($commandNpm) { return $commandNpm.Source }
   throw 'npm was not found alongside Node.js. Reinstall Node.js 22 LTS and run this script again.'
 }
 
 function Ensure-EnvironmentFile {
   $environmentFile = Join-Path $projectRoot '.env'
-  if (Test-Path -LiteralPath $environmentFile) { return }
+  if (Test-Path -LiteralPath $environmentFile) {
+    Write-Host "Found existing .env configuration file." -ForegroundColor Green
+    return $true
+  }
 
   $exampleFile = Join-Path $projectRoot '.env.example'
-  if (-not (Test-Path -LiteralPath $exampleFile)) { throw '.env.example is missing.' }
+  if (-not (Test-Path -LiteralPath $exampleFile)) {
+    @(
+      'LUMI_SITE_URL=http://localhost:3001'
+      'NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co'
+      'NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your-supabase-publishable-key'
+    ) | Set-Content -LiteralPath $exampleFile -Encoding utf8
+  }
 
   Write-Host "No .env file was found. Enter your Supabase project values to create one." -ForegroundColor Yellow
   $supabaseUrl = Read-Host 'Supabase project URL (for example, https://abc.supabase.co; leave blank to configure manually)'
   if ([string]::IsNullOrWhiteSpace($supabaseUrl)) {
     Copy-Item -LiteralPath $exampleFile -Destination $environmentFile
-    Write-Host 'Created .env from .env.example. Set the Supabase URL and publishable key, then run this script again.' -ForegroundColor Yellow
-    return $false
+    Write-Host 'Created .env from .env.example. Please set the Supabase URL and publishable key if needed.' -ForegroundColor Yellow
+    return $true
   }
 
   $publishableKey = Read-Host 'Supabase publishable key'
   if ([string]::IsNullOrWhiteSpace($publishableKey)) {
     Copy-Item -LiteralPath $exampleFile -Destination $environmentFile
-    Write-Host 'Created .env from .env.example. Set the publishable key, then run this script again.' -ForegroundColor Yellow
-    return $false
+    Write-Host 'Created .env from .env.example. Please set the publishable key if needed.' -ForegroundColor Yellow
+    return $true
   }
 
   @(
@@ -113,11 +184,23 @@ function Ensure-EnvironmentFile {
     "NEXT_PUBLIC_SUPABASE_URL=$($supabaseUrl.Trim())"
     "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=$($publishableKey.Trim())"
   ) | Set-Content -LiteralPath $environmentFile -Encoding utf8
-  Write-Host 'Created .env.' -ForegroundColor Green
+  Write-Host 'Created .env successfully.' -ForegroundColor Green
   return $true
 }
 
-Write-Host 'Lumi Compass setup' -ForegroundColor Cyan
+function Check-PortInUse([int]$port) {
+  try {
+    $conn = Get-NetTCPConnection -LocalPort $port -ErrorAction SilentlyContinue | Select-Object -First 1
+    if ($conn) { return $conn.OwningProcess }
+  } catch {}
+  return $null
+}
+
+Write-Host "========================================" -ForegroundColor Cyan
+Write-Host "      Lumi Compass Setup & Launcher     " -ForegroundColor Cyan
+Write-Host "========================================" -ForegroundColor Cyan
+Write-Host "Core project directory: $projectRoot" -ForegroundColor DarkGray
+
 $node = Get-NodeDetails
 if (-not $node -or $node.Major -lt $minimumNodeMajor) {
   if ($node) {
@@ -136,18 +219,34 @@ if (-not $node -or $node.Major -lt $minimumNodeMajor) {
 
 Write-Host "Using Node.js $($node.Version) at $($node.Path)" -ForegroundColor Green
 $npm = Get-NpmExecutable $node.Path
-Write-Host 'Installing the exact dependencies from package-lock.json...' -ForegroundColor Cyan
-& $npm ci
-if ($LASTEXITCODE -ne 0) { throw 'npm ci failed.' }
+
+$nodeModulesPath = Join-Path $projectRoot 'node_modules'
+if (-not (Test-Path -LiteralPath $nodeModulesPath) -or $ForceInstall) {
+  Write-Host 'Installing dependencies from package-lock.json (npm ci)...' -ForegroundColor Cyan
+  & $npm ci --prefix "$projectRoot"
+  if ($LASTEXITCODE -ne 0) { throw 'npm ci failed.' }
+} else {
+  Write-Host 'Dependencies are ready in node_modules.' -ForegroundColor Green
+}
 
 if ($InstallOnly) {
-  Write-Host 'Dependencies installed. Skipping environment setup and server start because -InstallOnly was specified.' -ForegroundColor Green
+  Write-Host 'Dependencies installed successfully. Skipping server start because -InstallOnly was specified.' -ForegroundColor Green
   exit 0
 }
 
-if (-not (Ensure-EnvironmentFile)) { exit 0 }
+if (-not (Ensure-EnvironmentFile)) {
+  Write-Host 'Configuration incomplete. Exiting.' -ForegroundColor Yellow
+  exit 0
+}
 
-Write-Host 'Starting the development server at http://localhost:3001' -ForegroundColor Green
-Write-Host 'Press Ctrl+C in this window to stop it.' -ForegroundColor DarkGray
-& $npm run dev
+$portOwner = Check-PortInUse 3001
+if ($portOwner) {
+  Write-Host "Note: Port 3001 is currently occupied by PID $portOwner." -ForegroundColor Yellow
+  Write-Host "If an instance of Lumi is already running, you may need to stop it first." -ForegroundColor Yellow
+}
+
+Write-Host "`nStarting Lumi Compass development server at http://localhost:3001" -ForegroundColor Green
+Write-Host "Press Ctrl+C in this window to stop the server.`n" -ForegroundColor DarkGray
+
+& $npm run dev --prefix "$projectRoot"
 exit $LASTEXITCODE
