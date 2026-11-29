@@ -1,4 +1,4 @@
-﻿import { NextRequest, NextResponse } from "next/server";
+import { NextRequest, NextResponse } from "next/server";
 import { publicInsights, publicManuals, publicProducts } from "@/lib/supabase/catalogue";
 import { adminApi, currentUser, customerApi } from "@/lib/supabase/portal";
 import { failure, databaseFailure, json, pick, type Fields } from "@/lib/supabase/responses";
@@ -9,8 +9,65 @@ export const dynamic = "force-dynamic";
 
 const configurationMessage = "Connect a Supabase project to use sign-in, requests and administration.";
 const string = (value: unknown) => typeof value === "string" ? value : "";
+
+function isLocalHostname(hostname: string) {
+  const host = hostname.toLowerCase();
+  return (
+    host === "localhost" ||
+    host.endsWith(".localhost") ||
+    host === "127.0.0.1" ||
+    host === "[::1]" ||
+    host === "::1"
+  );
+}
+
+function parseOriginUrl(rawOrigin: string | null): URL | null {
+  if (!rawOrigin) return null;
+  try {
+    const parsed = new URL(rawOrigin);
+    if (parsed.username || parsed.password) return null;
+    return parsed.protocol === "http:" || parsed.protocol === "https:" ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
+function isLocalOrigin(rawOrigin: string | null) {
+  const parsed = parseOriginUrl(rawOrigin);
+  return parsed ? isLocalHostname(parsed.hostname) : false;
+}
+
+function serverLocalOrigin(request: NextRequest): string | null {
+  const forwardedHost = request.headers.get("x-forwarded-host")?.split(",")[0]?.trim();
+  const hostHeader = forwardedHost || request.headers.get("host")?.split(",")[0]?.trim();
+  if (hostHeader) {
+    const forwardedProto = request.headers.get("x-forwarded-proto")?.split(",")[0]?.trim();
+    const protocol = forwardedProto === "https" || (!forwardedProto && request.nextUrl.protocol === "https:")
+      ? "https:"
+      : "http:";
+    const hostUrl = parseOriginUrl(`${protocol}//${hostHeader}`);
+    if (hostUrl) {
+      return isLocalHostname(hostUrl.hostname) ? hostUrl.origin : null;
+    }
+  }
+  return isLocalHostname(request.nextUrl.hostname) ? request.nextUrl.origin : null;
+}
+
 function appOrigin(request: NextRequest) {
-  return new URL(process.env.LUMI_SITE_URL || request.nextUrl.origin).origin;
+  return (
+    serverLocalOrigin(request) ??
+    parseOriginUrl(process.env.LUMI_SITE_URL ?? null)?.origin ??
+    request.nextUrl.origin
+  );
+}
+
+function isOriginAllowed(request: NextRequest, expectedOrigin: string) {
+  const requestOrigin = request.headers.get("origin");
+  if (isLocalOrigin(requestOrigin)) return true;
+  if (!requestOrigin && serverLocalOrigin(request) && request.headers.get("sec-fetch-site") !== "cross-site") {
+    return true;
+  }
+  return requestOrigin === expectedOrigin;
 }
 
 async function authApi(db: Database, request: NextRequest, action: string, fields: Fields, origin: string) {
@@ -89,7 +146,7 @@ async function handle(request: NextRequest, context: { params: Promise<{ path: s
   const method = request.method;
   try {
     const origin = appOrigin(request);
-    if (method !== "GET" && request.headers.get("origin") !== origin) {
+    if (method !== "GET" && !isOriginAllowed(request, origin)) {
       return failure("Request origin was rejected.", 403);
     }
     let fields: Fields = {};
